@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-gray-100">
+    <!-- Header Section -->
+    <header class="bg-black shadow-lg sticky top-0 z-50 border-b border-purple-900">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="./WhatsApp Image 2026-02-16 at 5.26.58 PM.jpeg" alt="SAP Logo" class="h-10 w-10 object-contain">
+                <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">Ashitosh Jinde</h1>
+            </div>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#hero" class="hover:text-purple-400 transition">Home</a></li>
+                    <li><a href="#about-me" class="hover:text-purple-400 transition">About</a></li>
+                    <li><a href="#portfolio" class="hover:text-purple-400 transition">Project</a></li>
+                    <li><a href="#services" class="hover:text-purple-400 transition">Services</a></li>
+
+                    <li><a href="#blog" class="hover:text-purple-400 transition">Blog</a></li>
+                    <li><a href="#contact" class="hover:text-purple-400 transition">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-gradient py-32">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 animate-fade-in">Welcome to My Portfolio</h1>
+            <p class="text-xl mb-8 text-gray-200">SAP Production Planning Consultant | Optimizing Manufacturing Excellence</p>
+            <a href="#about-me" class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-8 py-3 rounded-full font-bold hover:shadow-lg hover:shadow-purple-500/50 hover:scale-105 transition transform inline-block">Learn More</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me" class="bg-black py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">About Me</h2>
+            <div class="flex flex-wrap items-center justify-center">
+                <div class="w-full md:w-1/3 mb-8 md:mb-0">
+                    <div class="w-48 h-48 mx-auto rounded-full bg-gradient-to-r from-purple-500 to-pink-500 p-1">
+                        <img src="./WhatsApp Image 2026-02-16 at 5.26.58 PM.jpeg" alt="Ashitosh Jinde" class="w-full h-full rounded-full object-cover">
+                    </div>
+                </div>
+                <div class="w-full md:w-2/3 md:pl-10">
+                    <p class="mb-4 text-gray-300 leading-relaxed">Hello! I'm a SAP Production Planning (PP) Consultant with expertise in implementing and optimizing production planning modules for various industries. I specialize in MRP, capacity planning, shop floor control, and production execution.</p>
+                    <p class="text-gray-300 leading-relaxed">With hands-on experience in process manufacturing, discrete manufacturing, and repetitive manufacturing scenarios, I help organizations streamline their production processes, reduce costs, and improve efficiency through SAP PP solutions.</p>
+                    <div class="mt-6">
+                        <h3 class="text-xl font-bold text-purple-400 mb-3">Core Competencies</h3>
+                        <ul class="text-gray-300 space-y-2">
+                            <li>• SAP PP Module Configuration & Implementation</li>
+                            <li>• Material Requirements Planning (MRP)</li>
+                            <li>• Production Orders & Process Orders</li>
+                            <li>• Capacity Planning & Shop Floor Control</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="project" class="bg-gray-900 py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-green-400 to-cyan-500 bg-clip-text text-transparent">My Project</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-industry text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-purple-400">Production Planning Module - Process Manufacturing</h3>
+                        <p class="text-gray-400">Implementation of a new Production Planning module for a client in the process manufacturing sector.</p>
+                    </div>
+                </div>
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-cyan-500 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-cyan-400">MRP Implementation - Retail Organization</h3>
+                        <p class="text-gray-400">Implementation of MRP based on manual reorder point planning for a retail organization.</p>
+                    </div>
+                </div>
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-green-500 to-teal-500 flex items-center justify-center">
+                        <i class="fas fa-chart-pie text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-green-400">Custom PP Reporting Solution</h3>
+                        <p class="text-gray-400">Development and implementation of a custom reporting solution for PP data analysis.</p>
+                    </div>
+                </div>
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-yellow-500 to-orange-500 flex items-center justify-center">
+                        <i class="fas fa-cogs text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-yellow-400">Discrete Manufacturing Automation</h3>
+                        <p class="text-gray-400">Automatic consumption and goods receipt for discrete manufacturing operations.</p>
+                    </div>
+                </div>
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-red-500 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-sync-alt text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-red-400">Repetitive Manufacturing (REM) Simulation</h3>
+                        <p class="text-gray-400">Setting up and running scenarios using the repetitive manufacturing process, including backflushing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-black py-20 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">My Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-gray-900 rounded-lg p-8 text-center hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-500 to-cyan-500 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-3xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-blue-400">Demand & Material Planning (MRP)</h3>
+                    <p class="text-gray-400">Strategic planning and optimization of material requirements for efficient production.</p>
+                </div>
+                <div class="service-card bg-gray-900 rounded-lg p-8 text-center hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-500 to-teal-500 flex items-center justify-center">
+                        <i class="fas fa-tasks text-3xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-green-400">Production Order Management</h3>
+                    <p class="text-gray-400">Complete lifecycle management of production orders from creation to completion.</p>
+                </div>
+                <div class="service-card bg-gray-900 rounded-lg p-8 text-center hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-500 to-orange-500 flex items-center justify-center">
+                        <i class="fas fa-calendar-alt text-3xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-yellow-400">Scheduling & Capacity Planning</h3>
+                    <p class="text-gray-400">Optimize production schedules and capacity utilization for maximum efficiency.</p>
+                </div>
+                <div class="service-card bg-gray-900 rounded-lg p-8 text-center hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-box text-3xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-purple-400">Material Consumption & Goods Receipt</h3>
+                    <p class="text-gray-400">Track and manage material consumption and goods receipt processes seamlessly.</p>
+                </div>
+                <div class="service-card bg-gray-900 rounded-lg p-8 text-center hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-r from-red-500 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-chart-bar text-3xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-red-400">Production Monitoring & Reporting</h3>
+                    <p class="text-gray-400">Real-time monitoring and comprehensive reporting for production insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="bg-black py-20 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">Blog</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="blog-card bg-gray-900 rounded-lg p-8 hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 mb-4 rounded-lg bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-blog text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-purple-400">Blog Post Title 1</h3>
+                    <p class="text-gray-400 mb-4">A brief description of the blog post goes here.</p>
+                    <a href="#" class="text-purple-400 hover:text-purple-300 transition">Read More →</a>
+                </div>
+                <div class="blog-card bg-gray-900 rounded-lg p-8 hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 mb-4 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-blog text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-cyan-400">Blog Post Title 2</h3>
+                    <p class="text-gray-400 mb-4">A brief description of the blog post goes here.</p>
+                    <a href="#" class="text-cyan-400 hover:text-cyan-300 transition">Read More →</a>
+                </div>
+                <div class="blog-card bg-gray-900 rounded-lg p-8 hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 mb-4 rounded-lg bg-gradient-to-r from-green-500 to-teal-500 flex items-center justify-center">
+                        <i class="fas fa-blog text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-green-400">Blog Post Title 3</h3>
+                    <p class="text-gray-400 mb-4">A brief description of the blog post goes here.</p>
+                    <a href="#" class="text-green-400 hover:text-green-300 transition">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-black py-20 border-t border-purple-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">Contact</h2>
+            <p class="mb-8 text-gray-300">Feel free to reach out to me through the following channels:</p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="mailto:ASHITOSHJINDE6@gmail.com" class="contact-link bg-gradient-to-r from-red-500 to-pink-500 text-white px-6 py-3 rounded-lg hover:shadow-lg transition transform hover:scale-105">
+                    <i class="fas fa-envelope mr-2"></i>ASHITOSHJINDE6@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/ashitosh-jinde-224152248/" target="_blank" class="contact-link bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-6 py-3 rounded-lg hover:shadow-lg transition transform hover:scale-105">
+                    <i class="fab fa-linkedin mr-2"></i>LinkedIn
+                </a>
+                <a href="https://x.com/AshitoshJinsde" target="_blank" class="contact-link bg-gradient-to-r from-cyan-500 to-blue-400 text-white px-6 py-3 rounded-lg hover:shadow-lg transition transform hover:scale-105">
+                    <i class="fab fa-twitter mr-2"></i>Twitter
+                </a>
+                <a href="https://github.com/ashitoshjinde6-cmyk" target="_blank" class="contact-link bg-gradient-to-r from-gray-700 to-gray-900 text-white px-6 py-3 rounded-lg hover:shadow-lg transition transform hover:scale-105">
+                    <i class="fab fa-github mr-2"></i>GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-6 text-center text-gray-400 border-t border-purple-900">
+        <p>&copy; 2026 Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
